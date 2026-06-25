@@ -1,14 +1,14 @@
 <?php
 
-$host = "localhost";
-$dbname = "ecoomerce_formations";
-$username = "root";
-$password = "";
+$host = "sql205.infinityfree.com";
+$dbname = "if0_42267986_XXX";
+$username = "if0_42267986";
+$password = "uMEGUTpiPpiy8";
 
 try {
 
     $pdo = new PDO(
-        "mysql:host=$host;port=3307;dbname=$dbname;charset=utf8",
+        "mysql:host=$host;port=3306;dbname=$dbname;charset=utf8",
         $username,
         $password
     );
