@@ -1,0 +1,76 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.9.0",
+      "excludeFiles": "public/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/index.php?screen=index"
+    },
+    {
+      "source": "/index.php",
+      "destination": "/api/index.php?screen=index"
+    },
+    {
+      "source": "/about.php",
+      "destination": "/api/index.php?screen=about"
+    },
+    {
+      "source": "/contact.php",
+      "destination": "/api/index.php?screen=contact"
+    },
+    {
+      "source": "/produits/list.php",
+      "destination": "/api/index.php?screen=produits-list"
+    },
+    {
+      "source": "/produits/details.php",
+      "destination": "/api/index.php?screen=produits-details"
+    },
+    {
+      "source": "/auth/login.php",
+      "destination": "/api/index.php?screen=auth-login"
+    },
+    {
+      "source": "/auth/register.php",
+      "destination": "/api/index.php?screen=auth-register"
+    },
+    {
+      "source": "/cart/cart.php",
+      "destination": "/api/index.php?screen=cart-cart"
+    },
+    {
+      "source": "/cart/checkout.php",
+      "destination": "/api/index.php?screen=cart-checkout"
+    },
+    {
+      "source": "/account/index.php",
+      "destination": "/api/index.php?screen=account-index"
+    },
+    {
+      "source": "/account/order_details.php",
+      "destination": "/api/index.php?screen=account-order_details"
+    },
+    {
+      "source": "/account/edit_profile.php",
+      "destination": "/api/index.php?screen=account-edit_profile"
+    },
+    {
+      "source": "/cart/add_to_cart.php",
+      "destination": "/api/index.php?screen=cart-add_to_cart"
+    },
+    {
+      "source": "/cart/remove_from_cart.php",
+      "destination": "/api/index.php?screen=cart-remove_from_cart"
+    },
+    {
+      "source": "/auth/logout.php",
+      "destination": "/api/index.php?screen=auth-logout"
+    }
+  ]
+}
